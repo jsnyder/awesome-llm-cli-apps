@@ -31,6 +31,7 @@ Tools that expose macOS native apps to the command line, making them accessible 
 | [remindctl](https://github.com/steipete/remindctl) | CLI for Apple Reminders — list, add, edit, complete, delete reminders with JSON output. | [@steipete](https://github.com/steipete) |
 | [memo](https://github.com/antoniorodr/memo) | CLI for Apple Notes and Apple Reminders — create, view, edit, delete, search, move, and export notes. Python-based. | [@antoniorodr](https://github.com/antoniorodr) |
 | [remind](https://github.com/migueravila/remind) | Apple Reminders for terminal natives. Swift-based. | [@migueravila](https://github.com/migueravila) |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - |
 
 ## Messaging & Communication
 
